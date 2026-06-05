@@ -141,3 +141,22 @@ curl http://localhost:3000/redis
 - All sample apps use `express` and `ioredis`.
 - If Redis or Mongo is not available, set correct connection URLs via environment variables.
 - Use `docker compose logs -f` to inspect service logs.
+
+---
+
+## For Learners
+
+This repository is designed as a hands-on learning playground for common Redis patterns used with Node.js. If you're new to Redis or these examples, follow the quick steps below and then open `LEARNERS.md` for exercises and deeper explanations.
+
+- **Try one app at a time:** Each sample listens on port `3000` by default. Start only one service or change `PORT` in `src/index.js`.
+- **Use Docker for services:** Run `docker compose up -d` to start Redis and Mongo locally.
+- **Run a sample:**
+
+```bash
+cd Email-queue
+npm install
+npm run dev
+```
+
+- **Inspect keys:** Use `redis-cli` or a GUI (RedisInsight) to inspect keys created by the samples.
+- **Explore `LEARNERS.md`:** contains guided exercises, learning objectives, and suggestions for modifications you can try.
